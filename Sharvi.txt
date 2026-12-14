@@ -1,0 +1,3 @@
+Sharvi Namdeo
+Enrollment Number: BTAI25O1124
+Today I learned how to collaborate on GitHub by accepting an invitation, cloning a shared repository, and pushing changes.
